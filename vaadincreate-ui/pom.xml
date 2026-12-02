@@ -179,6 +179,13 @@
             <artifactId>vaadin-uiunittest</artifactId>
             <version>5.7.0</version>
             <scope>test</scope>
+            <exclusions>
+                <exclusion>
+                    <!-- Exclude the license checker to use the latest -->
+                    <groupId>com.vaadin</groupId>
+                    <artifactId>license-checker</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
         <dependency>
             <groupId>com.tngtech.archunit</groupId>
